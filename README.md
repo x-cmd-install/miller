@@ -14,15 +14,15 @@ x install miller
 
 ## Code insight
 
-Total: **1,020,982** lines of code across **618** files in the top 5 languages.
+Total: **1,021,267** lines of code across **620** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 715,955 | 0 | 0 | 89 |
-| Go | 287,872 | 10,692 | 10,271 | 399 |
-| Autoconf | 10,454 | 785 | 4,041 | 94 |
+| Go | 288,121 | 10,762 | 10,307 | 401 |
+| Autoconf | 10,460 | 785 | 4,042 | 94 |
 | Css | 1,504 | 115 | 356 | 5 |
-| Sh | 1,157 | 259 | 160 | 31 |
+| Sh | 1,185 | 270 | 161 | 31 |
 
 ## Source
 
@@ -32,89 +32,71 @@ Total: **1,020,982** lines of code across **618** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v6.23.0` (2026-11-22)
+- **Latest**: `v6.23.1` (2026-11-28)
 - **Last commit**: 2026-11-28
-- **Assets in release**: 37
+- **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 10,071 · **Forks**: 265 · **Open issues**: 733 · **Contributors**: 83
+- **Stars**: 10,070 · **Forks**: 265 · **Open issues**: 734 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 1315 · **Open PRs**: 17 · **Closed issues**: 672 · **Open issues**: 61 · **Commits**: 9499
+- **Releases**: 76 · **Merged PRs**: 1318 · **Open PRs**: 15 · **Closed issues**: 672 · **Open issues**: 62 · **Commits**: 9504
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 44 | 4 | 5 | 0 | 47 |
-| last60d | 2026-09-29 | 1 | 58 | 8 | 5 | 1 | 61 |
-| 90d | 2026-08-30 | 2 | 76 | 8 | 8 | 3 | 82 |
-| last180d | 2026-06-01 | 5 | 221 | 17 | 16 | 6 | 248 |
-| 360d | 2025-12-03 | 8 | 354 | 17 | 27 | 7 | 400 |
-| last720d | 2024-12-08 | 10 | 489 | 17 | 56 | 11 | 544 |
+| 30d | 2026-10-30 | 2 | 47 | 2 | 5 | 1 | 0 |
+| last60d | 2026-09-30 | 2 | 61 | 6 | 5 | 2 | 0 |
+| 90d | 2026-08-31 | 3 | 78 | 6 | 7 | 4 | 0 |
+| last180d | 2026-06-02 | 6 | 224 | 15 | 16 | 7 | 0 |
+| 360d | 2025-12-04 | 9 | 357 | 15 | 27 | 8 | 0 |
+| last720d | 2024-12-09 | 11 | 492 | 15 | 56 | 12 | 549 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [miller-6.23.0-1.src.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-1.src.rpm) | 3.1 MiB | `other` |
-| [miller-6.23.0-aix-ppc64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-aix-ppc64.rpm) | 5.9 MiB | `other` |
-| [miller-6.23.0-aix-ppc64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-aix-ppc64.tar.gz) | 5.7 MiB | `native/unknown` |
-| [miller-6.23.0-checksums.txt](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-checksums.txt) | 3.2 KiB | `other` |
-| [miller-6.23.0-darwin-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-darwin-amd64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
-| [miller-6.23.0-darwin-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-darwin-arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
-| [miller-6.23.0-freebsd-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-freebsd-386.tar.gz) | 5.5 MiB | `native/unknown` |
-| [miller-6.23.0-freebsd-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-freebsd-amd64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [miller-6.23.0-freebsd-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-freebsd-arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [miller-6.23.0-linux-386.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-386.deb) | 5.6 MiB | `other` |
-| [miller-6.23.0-linux-386.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-386.rpm) | 5.7 MiB | `other` |
-| [miller-6.23.0-linux-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-386.tar.gz) | 5.6 MiB | `native/unknown` |
-| [miller-6.23.0-linux-amd64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-amd64.deb) | 5.9 MiB | `native/linux/x64` |
-| [miller-6.23.0-linux-amd64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-amd64.rpm) | 6.1 MiB | `native/linux/x64` |
-| [miller-6.23.0-linux-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-amd64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [miller-6.23.0-linux-arm64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-arm64.deb) | 5.2 MiB | `native/linux/arm64` |
-| [miller-6.23.0-linux-arm64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-arm64.rpm) | 5.4 MiB | `native/linux/arm64` |
-| [miller-6.23.0-linux-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [miller-6.23.0-linux-armv6.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv6.deb) | 5.6 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-armv6.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv6.rpm) | 5.8 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-armv6.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv6.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-armv7.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv7.deb) | 5.6 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-armv7.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv7.rpm) | 5.8 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-armv7.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
-| [miller-6.23.0-linux-ppc64le.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-ppc64le.deb) | 5.2 MiB | `other` |
-| [miller-6.23.0-linux-ppc64le.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-ppc64le.rpm) | 5.4 MiB | `other` |
-| [miller-6.23.0-linux-ppc64le.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-ppc64le.tar.gz) | 5.3 MiB | `native/unknown` |
-| [miller-6.23.0-linux-riscv64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-riscv64.deb) | 5.5 MiB | `native/linux/riscv64` |
-| [miller-6.23.0-linux-riscv64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-riscv64.rpm) | 5.7 MiB | `native/linux/riscv64` |
-| [miller-6.23.0-linux-riscv64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-riscv64.tar.gz) | 5.5 MiB | `native/linux/riscv64` |
-| [miller-6.23.0-linux-s390x.deb](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-s390x.deb) | 5.7 MiB | `other` |
-| [miller-6.23.0-linux-s390x.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-s390x.rpm) | 5.9 MiB | `other` |
-| [miller-6.23.0-linux-s390x.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-linux-s390x.tar.gz) | 5.7 MiB | `native/unknown` |
-| [miller-6.23.0-windows-386.zip](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-windows-386.zip) | 5.8 MiB | `native/win/x64` |
-| [miller-6.23.0-windows-amd64.zip](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-windows-amd64.zip) | 6.1 MiB | `native/win/x64` |
-| [miller-6.23.0-windows-arm64.zip](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0-windows-arm64.zip) | 5.3 MiB | `native/win/arm64` |
-| [miller-6.23.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.0/miller-6.23.0.tar.gz) | 3.3 MiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/miller). **11** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.23.0` | ✅ latest |
-| Debian 14 | `6.18.1` | ⚠️ outdated |
-| Debian 13 | `6.13.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.11.0` | ⚠️ outdated |
-| Arch | `6.23.0` | ✅ latest |
-| Homebrew | `6.23.0` | ✅ latest |
-| Fedora rawhide | `6.13.0` | ⚠️ outdated |
-| Nix unstable | `6.22.0` | ⚠️ outdated |
-| Void | `6.22.0` | ⚠️ outdated |
-| Alpine edge | `6.16.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.22.0` | ⚠️ outdated |
+| [miller-6.23.1-1.src.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-1.src.rpm) | 3.1 MiB | `other` |
+| [miller-6.23.1-aix-ppc64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-aix-ppc64.rpm) | 5.9 MiB | `other` |
+| [miller-6.23.1-aix-ppc64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-aix-ppc64.tar.gz) | 5.8 MiB | `native/unknown` |
+| [miller-6.23.1-checksums.txt](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-checksums.txt) | 3.2 KiB | `other` |
+| [miller-6.23.1-darwin-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-amd64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
+| [miller-6.23.1-darwin-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
+| [miller-6.23.1-freebsd-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-386.tar.gz) | 5.5 MiB | `native/unknown` |
+| [miller-6.23.1-freebsd-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-amd64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [miller-6.23.1-freebsd-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
+| [miller-6.23.1-linux-386.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.deb) | 5.6 MiB | `other` |
+| [miller-6.23.1-linux-386.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.rpm) | 5.7 MiB | `other` |
+| [miller-6.23.1-linux-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.tar.gz) | 5.6 MiB | `native/unknown` |
+| [miller-6.23.1-linux-amd64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.deb) | 5.9 MiB | `native/linux/x64` |
+| [miller-6.23.1-linux-amd64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.rpm) | 6.1 MiB | `native/linux/x64` |
+| [miller-6.23.1-linux-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [miller-6.23.1-linux-arm64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.deb) | 5.2 MiB | `native/linux/arm64` |
+| [miller-6.23.1-linux-arm64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.rpm) | 5.4 MiB | `native/linux/arm64` |
+| [miller-6.23.1-linux-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
+| [miller-6.23.1-linux-armv6.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.deb) | 5.6 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-armv6.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.rpm) | 5.8 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-armv6.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-armv7.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.deb) | 5.6 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-armv7.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.rpm) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-armv7.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.tar.gz) | 5.6 MiB | `native/linux/arm` |
+| [miller-6.23.1-linux-ppc64le.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.deb) | 5.3 MiB | `other` |
+| [miller-6.23.1-linux-ppc64le.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.rpm) | 5.4 MiB | `other` |
+| [miller-6.23.1-linux-ppc64le.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.tar.gz) | 5.3 MiB | `native/unknown` |
+| [miller-6.23.1-linux-riscv64.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.deb) | 5.5 MiB | `native/linux/riscv64` |
+| [miller-6.23.1-linux-riscv64.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.rpm) | 5.7 MiB | `native/linux/riscv64` |
+| [miller-6.23.1-linux-riscv64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.tar.gz) | 5.5 MiB | `native/linux/riscv64` |
+| [miller-6.23.1-linux-s390x.deb](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.deb) | 5.7 MiB | `other` |
+| [miller-6.23.1-linux-s390x.rpm](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.rpm) | 5.9 MiB | `other` |
+| [miller-6.23.1-linux-s390x.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.tar.gz) | 5.7 MiB | `native/unknown` |
+| [miller-6.23.1-windows-386.zip](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-386.zip) | 5.9 MiB | `native/win/x64` |
+| [miller-6.23.1-windows-amd64.zip](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip) | 6.1 MiB | `native/win/x64` |
+| [miller-6.23.1-windows-arm64.zip](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-arm64.zip) | 5.3 MiB | `native/win/arm64` |
+| [miller-6.23.1.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz) | 3.4 MiB | `native/unknown` |
+| [miller-6.23.1.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz.sha256) | 87 B | `other` |
 
 ## Improve this data
 
@@ -125,4 +107,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:27:52Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:29:43Z._
