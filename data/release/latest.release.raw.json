@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3318,
       "digest": "sha256:e77ad4ff59b9a4a462f64909ea2d330c5fa1c043df32e1c9e2e8ccc73414031d",
-      "download_count": 68,
+      "download_count": 73,
       "created_at": "2026-11-28T19:38:04Z",
       "updated_at": "2026-11-28T19:38:04Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6335334,
       "digest": "sha256:5d015e4daa66f4a3a27b16001ddad62d603e2bdfff7163358ec311abd0659d86",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-11-28T19:37:59Z",
       "updated_at": "2026-11-28T19:38:00Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5734552,
       "digest": "sha256:3f697632f484b775f184a825f31ace6b392d3fa4cc497d6b538ac758080fe4bc",
-      "download_count": 62,
+      "download_count": 74,
       "created_at": "2026-11-28T19:38:00Z",
       "updated_at": "2026-11-28T19:38:00Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6230502,
       "digest": "sha256:aebad0395940675efec9c541b5c16d3f84a2f861e2cf0b6d9cfe8e7b5fe5eecf",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-11-28T19:38:02Z",
       "updated_at": "2026-11-28T19:38:02Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 6235776,
       "digest": "sha256:498de90c308618aac0b4d5197c35c954f339e33d6cd574c945530a2c7054f027",
-      "download_count": 459,
+      "download_count": 669,
       "created_at": "2026-11-28T19:37:57Z",
       "updated_at": "2026-11-28T19:37:58Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 5489090,
       "digest": "sha256:78791ab164a7fa66e6ce58e4c7bd5f4ddfca8ee8db258b82a70f104be346909f",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-28T19:38:03Z",
       "updated_at": "2026-11-28T19:38:03Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 5501454,
       "digest": "sha256:c823b11f6aae03f986d3fc458f15945cd77c706c8e0a1c687b6ac376c05259d0",
-      "download_count": 44,
+      "download_count": 55,
       "created_at": "2026-11-28T19:37:57Z",
       "updated_at": "2026-11-28T19:37:58Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 6135522,
       "digest": "sha256:ad0842db3e23833eda0b4e1d571b5b723999fea4fcd45e2a3cb2db96f6c16353",
-      "download_count": 30,
+      "download_count": 39,
       "created_at": "2026-11-28T19:37:56Z",
       "updated_at": "2026-11-28T19:37:57Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-386.zip"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 6396484,
       "digest": "sha256:260ce6677d62a4ebd527211b7279d020192cf9365deb33548e3d51c70066cf2d",
-      "download_count": 286,
+      "download_count": 407,
       "created_at": "2026-11-28T19:37:58Z",
       "updated_at": "2026-11-28T19:37:59Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 5575457,
       "digest": "sha256:1f24b2902c27c4e02173df868c0c547536b280fd52e7f6f9f56ce1c5c48dfb0e",
-      "download_count": 26,
+      "download_count": 41,
       "created_at": "2026-11-28T19:37:59Z",
       "updated_at": "2026-11-28T19:38:00Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-arm64.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 3518578,
       "digest": "sha256:2c0ff011198f5a5a18bfa5b12d0858116bf1d4c20c3c905a2b829f18d19c0989",
-      "download_count": 87,
+      "download_count": 96,
       "created_at": "2026-11-28T19:32:10Z",
       "updated_at": "2026-11-28T19:32:10Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:8f5028e3409a8071a466ac81d31edb5be10d480b2c4f345b3dc13fbec69fa8e5",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-28T19:46:12Z",
       "updated_at": "2026-11-28T19:46:13Z",
       "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz.sha256"
