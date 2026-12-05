@@ -14,13 +14,13 @@ x install miller
 
 ## Code insight
 
-Total: **1,021,738** lines of code across **623** files in the top 5 languages.
+Total: **1,021,770** lines of code across **623** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 715,955 | 0 | 0 | 89 |
-| Go | 288,554 | 10,795 | 10,348 | 404 |
-| Autoconf | 10,498 | 785 | 4,053 | 94 |
+| Go | 288,580 | 10,802 | 10,350 | 404 |
+| Autoconf | 10,500 | 785 | 4,054 | 94 |
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.23.1` (2026-11-28)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-05
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 10,074 · **Forks**: 268 · **Open issues**: 737 · **Contributors**: 90
+- **Stars**: 10,072 · **Forks**: 269 · **Open issues**: 738 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 1336 · **Open PRs**: 15 · **Closed issues**: 680 · **Open issues**: 57 · **Commits**: 9522
+- **Releases**: 76 · **Merged PRs**: 1344 · **Open PRs**: 14 · **Closed issues**: 681 · **Open issues**: 57 · **Commits**: 9530
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 57 | 4 | 7 | 1 | 63 |
-| last60d | 2026-10-05 | 2 | 79 | 6 | 8 | 2 | 84 |
-| 90d | 2026-09-05 | 3 | 95 | 6 | 11 | 2 | 103 |
-| last180d | 2026-06-07 | 6 | 239 | 15 | 20 | 6 | 269 |
-| 360d | 2025-12-09 | 9 | 372 | 15 | 32 | 6 | 418 |
-| last720d | 2024-12-14 | 11 | 507 | 15 | 61 | 10 | 564 |
+| 30d | 2026-11-05 | 2 | 64 | 3 | 8 | 1 | 70 |
+| last60d | 2026-10-06 | 2 | 87 | 5 | 9 | 2 | 91 |
+| 90d | 2026-09-06 | 3 | 103 | 5 | 12 | 2 | 110 |
+| last180d | 2026-06-08 | 6 | 247 | 14 | 21 | 6 | 276 |
+| 360d | 2025-12-10 | 9 | 379 | 14 | 33 | 6 | 425 |
+| last720d | 2024-12-15 | 11 | 515 | 14 | 62 | 10 | 572 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:54:08Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:13:55Z._
