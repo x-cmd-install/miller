@@ -14,13 +14,13 @@ x install miller
 
 ## Code insight
 
-Total: **1,021,943** lines of code across **624** files in the top 5 languages.
+Total: **1,021,944** lines of code across **624** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 715,955 | 0 | 0 | 89 |
 | Go | 288,744 | 10,824 | 10,364 | 405 |
-| Autoconf | 10,507 | 785 | 4,056 | 94 |
+| Autoconf | 10,508 | 785 | 4,057 | 94 |
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,073 · **Forks**: 271 · **Open issues**: 739 · **Contributors**: 92
+- **Stars**: 10,073 · **Forks**: 275 · **Open issues**: 739 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 1350 · **Open PRs**: 13 · **Closed issues**: 683 · **Open issues**: 56 · **Commits**: 9547
+- **Releases**: 77 · **Merged PRs**: 1351 · **Open PRs**: 15 · **Closed issues**: 683 · **Open issues**: 56 · **Commits**: 9548
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 67 | 3 | 10 | 0 | 67 |
-| last60d | 2026-10-07 | 3 | 93 | 4 | 11 | 1 | 102 |
-| 90d | 2026-09-07 | 4 | 108 | 4 | 14 | 1 | 117 |
-| last180d | 2026-06-09 | 7 | 250 | 13 | 22 | 5 | 285 |
-| 360d | 2025-12-11 | 10 | 385 | 13 | 35 | 5 | 431 |
-| last720d | 2024-12-16 | 12 | 521 | 13 | 64 | 9 | 589 |
+| 30d | 2026-11-08 | 3 | 67 | 4 | 10 | 0 | 68 |
+| last60d | 2026-10-09 | 3 | 94 | 5 | 11 | 1 | 103 |
+| 90d | 2026-09-09 | 4 | 105 | 5 | 14 | 1 | 118 |
+| last180d | 2026-06-11 | 7 | 251 | 15 | 22 | 5 | 286 |
+| 360d | 2025-12-13 | 10 | 384 | 15 | 35 | 5 | 432 |
+| last720d | 2024-12-18 | 12 | 521 | 15 | 64 | 9 | 590 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:14:19Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:02:24Z._
