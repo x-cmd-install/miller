@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 1422 · **Open PRs**: 10 · **Closed issues**: 689 · **Open issues**: 55 · **Commits**: 9619
+- **Releases**: 77 · **Merged PRs**: 1422 · **Open PRs**: 15 · **Closed issues**: 689 · **Open issues**: 55 · **Commits**: 9619
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 113 | 1 | 12 | 0 | 118 |
-| last60d | 2026-10-21 | 3 | 153 | 1 | 16 | 0 | 160 |
-| 90d | 2026-09-21 | 4 | 170 | 1 | 19 | 1 | 177 |
-| last180d | 2026-06-23 | 6 | 304 | 10 | 25 | 4 | 321 |
-| 360d | 2025-12-25 | 10 | 452 | 10 | 40 | 5 | 503 |
-| last720d | 2024-12-30 | 12 | 589 | 10 | 68 | 9 | 657 |
+| 30d | 2026-11-21 | 3 | 112 | 6 | 12 | 0 | 118 |
+| last60d | 2026-10-22 | 3 | 151 | 6 | 16 | 0 | 160 |
+| 90d | 2026-09-22 | 4 | 170 | 6 | 19 | 1 | 177 |
+| last180d | 2026-06-24 | 6 | 301 | 15 | 25 | 4 | 321 |
+| 360d | 2025-12-26 | 10 | 452 | 15 | 40 | 5 | 503 |
+| last720d | 2024-12-31 | 12 | 589 | 15 | 68 | 9 | 657 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:08:43Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:43:42Z._
