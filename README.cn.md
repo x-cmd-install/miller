@@ -14,12 +14,12 @@ x install miller
 
 ## 代码洞察
 
-合计: **1,025,056** 行代码（覆盖前 5 种语言、共 **645** 个文件）。
+合计: **1,025,143** 行代码（覆盖前 5 种语言、共 **648** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 715,979 | 0 | 0 | 94 |
-| Go | 291,815 | 10,934 | 10,649 | 421 |
+| Json | 715,993 | 0 | 0 | 97 |
+| Go | 291,886 | 10,956 | 10,654 | 421 |
 | Autoconf | 10,525 | 785 | 4,060 | 94 |
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
@@ -42,71 +42,71 @@ x install miller
 
 ## 发布
 
-- **最新版本**: `v6.24.0` (2026-12-06)
-- **最近提交**: 2026-12-20
+- **最新版本**: `v6.25.0` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 38 个
 
 ## 流行度
 
-- **Star**: 10,075 · **Fork**: 287 · **开放 issue**: 744 · **贡献者**: 111
+- **Star**: 10,076 · **Fork**: 289 · **开放 issue**: 747 · **贡献者**: 111
 
 ## 累计统计
 
-- **发布数**: 77 · **已合并 PR**: 1422 · **开放 PR**: 15 · **已关闭 issue**: 689 · **开放 issue**: 55 · **提交数**: 9619
+- **发布数**: 78 · **已合并 PR**: 1428 · **开放 PR**: 15 · **已关闭 issue**: 689 · **开放 issue**: 58 · **提交数**: 9627
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 112 | 6 | 12 | 0 | 118 |
-| last60d | 2026-10-22 | 3 | 151 | 6 | 16 | 0 | 160 |
-| 90d | 2026-09-22 | 4 | 170 | 6 | 19 | 1 | 177 |
-| last180d | 2026-06-24 | 6 | 301 | 15 | 25 | 4 | 321 |
-| 360d | 2025-12-26 | 10 | 452 | 15 | 40 | 5 | 503 |
-| last720d | 2024-12-31 | 12 | 589 | 15 | 68 | 9 | 657 |
+| 30d | 2026-11-22 | 4 | 115 | 6 | 12 | 3 | 126 |
+| last60d | 2026-10-23 | 4 | 156 | 6 | 16 | 3 | 168 |
+| 90d | 2026-09-23 | 5 | 176 | 6 | 19 | 4 | 185 |
+| last180d | 2026-06-25 | 7 | 306 | 15 | 25 | 7 | 329 |
+| 360d | 2025-12-27 | 11 | 458 | 15 | 40 | 8 | 511 |
+| last720d | 2025-01-01 | 13 | 595 | 15 | 68 | 12 | 665 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [miller-6.24.0-1.src.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-1.src.rpm) | 3.1 MiB | `other` |
-| [miller-6.24.0-aix-ppc64.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-aix-ppc64.rpm) | 6.0 MiB | `other` |
-| [miller-6.24.0-aix-ppc64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-aix-ppc64.tar.gz) | 5.8 MiB | `native/unknown` |
-| [miller-6.24.0-checksums.txt](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-checksums.txt) | 3.2 KiB | `other` |
-| [miller-6.24.0-darwin-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-amd64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [miller-6.24.0-darwin-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
-| [miller-6.24.0-freebsd-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-386.tar.gz) | 5.6 MiB | `native/unknown` |
-| [miller-6.24.0-freebsd-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-amd64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [miller-6.24.0-freebsd-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-arm64.tar.gz) | 5.2 MiB | `native/linux/arm64` |
-| [miller-6.24.0-linux-386.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.deb) | 5.6 MiB | `other` |
-| [miller-6.24.0-linux-386.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.rpm) | 5.7 MiB | `other` |
-| [miller-6.24.0-linux-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.tar.gz) | 5.6 MiB | `native/unknown` |
-| [miller-6.24.0-linux-amd64.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.deb) | 6.0 MiB | `native/linux/x64` |
-| [miller-6.24.0-linux-amd64.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.rpm) | 6.1 MiB | `native/linux/x64` |
-| [miller-6.24.0-linux-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [miller-6.24.0-linux-arm64.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.deb) | 5.3 MiB | `native/linux/arm64` |
-| [miller-6.24.0-linux-arm64.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.rpm) | 5.4 MiB | `native/linux/arm64` |
-| [miller-6.24.0-linux-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
-| [miller-6.24.0-linux-armv6.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.deb) | 5.7 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-armv6.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.rpm) | 5.8 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-armv6.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-armv7.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.deb) | 5.6 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-armv7.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.rpm) | 5.8 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-armv7.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
-| [miller-6.24.0-linux-ppc64le.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.deb) | 5.3 MiB | `other` |
-| [miller-6.24.0-linux-ppc64le.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.rpm) | 5.4 MiB | `other` |
-| [miller-6.24.0-linux-ppc64le.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.tar.gz) | 5.3 MiB | `native/unknown` |
-| [miller-6.24.0-linux-riscv64.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.deb) | 5.6 MiB | `native/linux/riscv64` |
-| [miller-6.24.0-linux-riscv64.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.rpm) | 5.7 MiB | `native/linux/riscv64` |
-| [miller-6.24.0-linux-riscv64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.tar.gz) | 5.6 MiB | `native/linux/riscv64` |
-| [miller-6.24.0-linux-s390x.deb](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.deb) | 5.8 MiB | `other` |
-| [miller-6.24.0-linux-s390x.rpm](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.rpm) | 6.0 MiB | `other` |
-| [miller-6.24.0-linux-s390x.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.tar.gz) | 5.8 MiB | `native/unknown` |
-| [miller-6.24.0-windows-386.zip](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-386.zip) | 5.9 MiB | `native/win/x64` |
-| [miller-6.24.0-windows-amd64.zip](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip) | 6.1 MiB | `native/win/x64` |
-| [miller-6.24.0-windows-arm64.zip](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-arm64.zip) | 5.3 MiB | `native/win/arm64` |
-| [miller-6.24.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0.tar.gz) | 3.4 MiB | `native/unknown` |
-| [miller-6.24.0.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0.tar.gz.sha256) | 87 B | `other` |
+| [miller-6.25.0-1.src.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-1.src.rpm) | 3.2 MiB | `other` |
+| [miller-6.25.0-aix-ppc64.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-aix-ppc64.rpm) | 6.0 MiB | `other` |
+| [miller-6.25.0-aix-ppc64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-aix-ppc64.tar.gz) | 5.8 MiB | `native/unknown` |
+| [miller-6.25.0-checksums.txt](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-checksums.txt) | 3.2 KiB | `other` |
+| [miller-6.25.0-darwin-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-darwin-amd64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [miller-6.25.0-darwin-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-darwin-arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
+| [miller-6.25.0-freebsd-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-freebsd-386.tar.gz) | 5.6 MiB | `native/unknown` |
+| [miller-6.25.0-freebsd-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-freebsd-amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [miller-6.25.0-freebsd-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-freebsd-arm64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
+| [miller-6.25.0-linux-386.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-386.deb) | 5.6 MiB | `other` |
+| [miller-6.25.0-linux-386.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-386.rpm) | 5.8 MiB | `other` |
+| [miller-6.25.0-linux-386.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-386.tar.gz) | 5.6 MiB | `native/unknown` |
+| [miller-6.25.0-linux-amd64.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-amd64.deb) | 6.0 MiB | `native/linux/x64` |
+| [miller-6.25.0-linux-amd64.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-amd64.rpm) | 6.2 MiB | `native/linux/x64` |
+| [miller-6.25.0-linux-amd64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [miller-6.25.0-linux-arm64.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-arm64.deb) | 5.3 MiB | `native/linux/arm64` |
+| [miller-6.25.0-linux-arm64.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-arm64.rpm) | 5.4 MiB | `native/linux/arm64` |
+| [miller-6.25.0-linux-arm64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-arm64.tar.gz) | 5.3 MiB | `native/linux/arm64` |
+| [miller-6.25.0-linux-armv6.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv6.deb) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-armv6.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv6.rpm) | 5.9 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-armv6.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv6.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-armv7.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv7.deb) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-armv7.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv7.rpm) | 5.8 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-armv7.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-armv7.tar.gz) | 5.7 MiB | `native/linux/arm` |
+| [miller-6.25.0-linux-ppc64le.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-ppc64le.deb) | 5.3 MiB | `other` |
+| [miller-6.25.0-linux-ppc64le.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-ppc64le.rpm) | 5.5 MiB | `other` |
+| [miller-6.25.0-linux-ppc64le.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-ppc64le.tar.gz) | 5.3 MiB | `native/unknown` |
+| [miller-6.25.0-linux-riscv64.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-riscv64.deb) | 5.6 MiB | `native/linux/riscv64` |
+| [miller-6.25.0-linux-riscv64.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-riscv64.rpm) | 5.7 MiB | `native/linux/riscv64` |
+| [miller-6.25.0-linux-riscv64.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-riscv64.tar.gz) | 5.6 MiB | `native/linux/riscv64` |
+| [miller-6.25.0-linux-s390x.deb](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-s390x.deb) | 5.8 MiB | `other` |
+| [miller-6.25.0-linux-s390x.rpm](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-s390x.rpm) | 6.0 MiB | `other` |
+| [miller-6.25.0-linux-s390x.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-s390x.tar.gz) | 5.8 MiB | `native/unknown` |
+| [miller-6.25.0-windows-386.zip](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-windows-386.zip) | 5.9 MiB | `native/win/x64` |
+| [miller-6.25.0-windows-amd64.zip](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-windows-amd64.zip) | 6.2 MiB | `native/win/x64` |
+| [miller-6.25.0-windows-arm64.zip](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-windows-arm64.zip) | 5.4 MiB | `native/win/arm64` |
+| [miller-6.25.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz) | 3.4 MiB | `native/unknown` |
+| [miller-6.25.0.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz.sha256) | 87 B | `other` |
 
 ## 改进这些数据
 
@@ -117,4 +117,4 @@ miller 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:43:45Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:53:14Z._
