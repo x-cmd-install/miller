@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.25.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 10,076 · **Forks**: 289 · **Open issues**: 747 · **Contributors**: 111
+- **Stars**: 10,075 · **Forks**: 291 · **Open issues**: 747 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1428 · **Open PRs**: 15 · **Closed issues**: 689 · **Open issues**: 58 · **Commits**: 9627
+- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 23 · **Closed issues**: 689 · **Open issues**: 58 · **Commits**: 9628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 115 | 6 | 12 | 3 | 126 |
-| last60d | 2026-10-23 | 4 | 156 | 6 | 16 | 3 | 168 |
-| 90d | 2026-09-23 | 5 | 176 | 6 | 19 | 4 | 185 |
-| last180d | 2026-06-25 | 7 | 306 | 15 | 25 | 7 | 329 |
-| 360d | 2025-12-27 | 11 | 458 | 15 | 40 | 8 | 511 |
-| last720d | 2025-01-01 | 13 | 595 | 15 | 68 | 12 | 665 |
+| 30d | 2026-11-23 | 3 | 113 | 14 | 12 | 3 | 127 |
+| last60d | 2026-10-24 | 4 | 157 | 14 | 16 | 3 | 169 |
+| 90d | 2026-09-24 | 5 | 177 | 14 | 19 | 4 | 186 |
+| last180d | 2026-06-26 | 7 | 305 | 23 | 25 | 7 | 330 |
+| 360d | 2025-12-28 | 11 | 459 | 23 | 40 | 8 | 512 |
+| last720d | 2025-01-02 | 13 | 596 | 23 | 68 | 12 | 666 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:53:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:11:15Z._
