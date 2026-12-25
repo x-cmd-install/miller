@@ -24,16 +24,6 @@ Total: **1,025,143** lines of code across **648** files in the top 5 languages.
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.6 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/johnkerl/miller>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,077 · **Forks**: 300 · **Open issues**: 747 · **Contributors**: 111
+- **Stars**: 10,078 · **Forks**: 309 · **Open issues**: 749 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 35 · **Closed issues**: 689 · **Open issues**: 58 · **Commits**: 9628
+- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 50 · **Closed issues**: 689 · **Open issues**: 60 · **Commits**: 9628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 112 | 26 | 12 | 3 | 127 |
-| last60d | 2026-10-25 | 4 | 157 | 26 | 16 | 3 | 169 |
-| 90d | 2026-09-25 | 5 | 175 | 26 | 19 | 4 | 186 |
-| last180d | 2026-06-27 | 7 | 305 | 35 | 25 | 7 | 330 |
-| 360d | 2025-12-29 | 11 | 459 | 35 | 40 | 8 | 512 |
-| last720d | 2025-01-03 | 13 | 596 | 35 | 68 | 12 | 666 |
+| 30d | 2026-11-25 | 3 | 112 | 41 | 12 | 5 | 127 |
+| last60d | 2026-10-26 | 4 | 154 | 41 | 16 | 5 | 169 |
+| 90d | 2026-09-26 | 4 | 175 | 41 | 19 | 6 | 186 |
+| last180d | 2026-06-28 | 7 | 298 | 50 | 24 | 9 | 330 |
+| 360d | 2025-12-30 | 11 | 459 | 50 | 40 | 10 | 512 |
+| last720d | 2025-01-04 | 13 | 596 | 50 | 68 | 14 | 666 |
 
 ## Release assets
 
@@ -108,6 +98,25 @@ Lowest-scoring checks:
 | [miller-6.25.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz) | 3.4 MiB | `native/unknown` |
 | [miller-6.25.0.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz.sha256) | 87 B | `other` |
 
+## Distribution status
+
+Reported by **96** distros on [repology.org](https://repology.org/project/miller). **9** are ✅ on the latest upstream release, **80** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `6.24.0` | ⚠️ outdated |
+| Debian 14 | `6.24.0` | ⚠️ outdated |
+| Debian 13 | `6.13.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.11.0` | ⚠️ outdated |
+| Arch | `6.25.0` | ✅ latest |
+| Homebrew | `6.25.0` | ✅ latest |
+| Fedora rawhide | `6.13.0` | ⚠️ outdated |
+| Nix unstable | `6.24.0` | ⚠️ outdated |
+| Void | `6.24.0` | ⚠️ outdated |
+| Alpine edge | `6.16.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `6.24.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `miller` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +126,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:49:34Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:25Z._

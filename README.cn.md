@@ -24,16 +24,6 @@ x install miller
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.6 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/johnkerl/miller>
@@ -48,22 +38,22 @@ x install miller
 
 ## 流行度
 
-- **Star**: 10,077 · **Fork**: 300 · **开放 issue**: 747 · **贡献者**: 111
+- **Star**: 10,078 · **Fork**: 309 · **开放 issue**: 749 · **贡献者**: 111
 
 ## 累计统计
 
-- **发布数**: 78 · **已合并 PR**: 1429 · **开放 PR**: 35 · **已关闭 issue**: 689 · **开放 issue**: 58 · **提交数**: 9628
+- **发布数**: 78 · **已合并 PR**: 1429 · **开放 PR**: 50 · **已关闭 issue**: 689 · **开放 issue**: 60 · **提交数**: 9628
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 112 | 26 | 12 | 3 | 127 |
-| last60d | 2026-10-25 | 4 | 157 | 26 | 16 | 3 | 169 |
-| 90d | 2026-09-25 | 5 | 175 | 26 | 19 | 4 | 186 |
-| last180d | 2026-06-27 | 7 | 305 | 35 | 25 | 7 | 330 |
-| 360d | 2025-12-29 | 11 | 459 | 35 | 40 | 8 | 512 |
-| last720d | 2025-01-03 | 13 | 596 | 35 | 68 | 12 | 666 |
+| 30d | 2026-11-25 | 3 | 112 | 41 | 12 | 5 | 127 |
+| last60d | 2026-10-26 | 4 | 154 | 41 | 16 | 5 | 169 |
+| 90d | 2026-09-26 | 4 | 175 | 41 | 19 | 6 | 186 |
+| last180d | 2026-06-28 | 7 | 298 | 50 | 24 | 9 | 330 |
+| 360d | 2025-12-30 | 11 | 459 | 50 | 40 | 10 | 512 |
+| last720d | 2025-01-04 | 13 | 596 | 50 | 68 | 14 | 666 |
 
 ## Release 资产
 
@@ -108,6 +98,25 @@ x install miller
 | [miller-6.25.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz) | 3.4 MiB | `native/unknown` |
 | [miller-6.25.0.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz.sha256) | 87 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/miller) 上共有 **96** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**80** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `6.24.0` | ⚠️ outdated |
+| Debian 14 | `6.24.0` | ⚠️ outdated |
+| Debian 13 | `6.13.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.11.0` | ⚠️ outdated |
+| Arch | `6.25.0` | ✅ latest |
+| Homebrew | `6.25.0` | ✅ latest |
+| Fedora rawhide | `6.13.0` | ⚠️ outdated |
+| Nix unstable | `6.24.0` | ⚠️ outdated |
+| Void | `6.24.0` | ⚠️ outdated |
+| Alpine edge | `6.16.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `6.24.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 miller 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `miller` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -117,4 +126,4 @@ miller 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:49:35Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:23:26Z._
