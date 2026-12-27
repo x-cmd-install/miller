@@ -1,55 +1,33 @@
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: nix_stable_24_05
   srcname: miller
-  binnames:
-    - miller
   visiblename: miller
-  version: 6.6.0
-  origversion: 6.6.0-2
+  version: 6.12.0
+  origversion: null
   status: outdated
+  summary: Like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally-indexed
   maintainers:
-    - skitt@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
+    - mstarzyk@gmail.com
+  licenses:
+    - BSD-2-Clause
+- repo: gnuguix
   srcname: miller
-  binnames:
-    - miller
+  binname: miller
   visiblename: miller
-  version: 6.13.0
-  origversion: 6.13.0-1
+  version: 6.17.0
+  origversion: null
   status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
+  summary: Text-formatted data processing tool
+- repo: stalix
+  srcname: bin/miller
+  binname: bin/miller
+  visiblename: bin/miller
   version: 6.24.0
-  origversion: 6.24.0-1
+  origversion: null
   status: outdated
   maintainers:
-    - skitt@debian.org
+    - anton@samokhvalov.xyz
   categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
-  version: 5.10.0
-  origversion: 5.10.0-1
-  status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - utils
+    - bin
 - repo: alpine_3_18
   subrepo: community
   srcname: miller
@@ -180,6 +158,17 @@
     - cielesti@protonmail.com
   licenses:
     - BSD-2-Clause
+- repo: stalix_dev
+  srcname: bin/miller
+  binname: bin/miller
+  visiblename: bin/miller
+  version: 6.25.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: alpine_3_23
   subrepo: community
   srcname: miller
@@ -206,19 +195,6 @@
     - cielesti@protonmail.com
   licenses:
     - BSD-2-Clause
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
-  version: 3.4.0
-  origversion: 3.4.0-1
-  status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - universe/misc
 - repo: alpine_3_24
   subrepo: community
   srcname: miller
@@ -482,22 +458,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: release
-  srcname: miller
-  binnames:
-    - miller
-    - miller-debuginfo
-    - miller-debugsource
-  visiblename: miller
-  version: 5.10.2
-  origversion: 5.10.2-5.fc39
-  status: legacy
-  summary: Name-indexed data processing tool
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: miller
   binnames:
@@ -511,6 +471,22 @@
   summary: Name-indexed data processing tool
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: miller
+  binnames:
+    - miller
+    - miller-debuginfo
+    - miller-debugsource
+  visiblename: miller
+  version: 5.10.2
+  origversion: 5.10.2-5.fc39
+  status: legacy
+  summary: Name-indexed data processing tool
+  licenses:
+    - BSD
   categories:
     - Unspecified
 - repo: fedora_41
@@ -668,14 +644,6 @@
     - BSD-2
   categories:
     - sys-apps
-- repo: gnuguix
-  srcname: miller
-  binname: miller
-  visiblename: miller
-  version: 6.17.0
-  origversion: null
-  status: outdated
-  summary: Text-formatted data processing tool
 - repo: homebrew
   srcname: miller
   visiblename: miller
@@ -747,19 +715,6 @@
     - BSD-2
   categories:
     - sys-apps
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
-  version: 6.13.0
-  origversion: 6.13.0-1
-  status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - utils
 - repo: macports
   srcname: textproc/miller
   binname: miller
@@ -805,17 +760,6 @@
   origversion: 6.25.0-1
   status: newest
   summary: Name-indexed data processing tool
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_24_05
-  srcname: miller
-  visiblename: miller
-  version: 6.12.0
-  origversion: null
-  status: outdated
-  summary: Like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally-indexed
-  maintainers:
-    - mstarzyk@gmail.com
   licenses:
     - BSD-2-Clause
 - repo: nix_stable_24_11
@@ -950,7 +894,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: miller
   binnames:
     - miller
@@ -963,7 +907,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: miller
   binnames:
     - miller
@@ -1011,6 +955,84 @@
     - drixter@e-utp.net
   categories:
     - textproc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 5.10.0
+  origversion: 5.10.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.13.0
+  origversion: 6.13.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.6.0
+  origversion: 6.6.0-2
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.13.0
+  origversion: 6.13.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.24.0
+  origversion: 6.24.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.24.0
+  origversion: 6.24.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - universe/misc
 - repo: scoop
   subrepo: main
   binname: miller
@@ -1020,28 +1042,6 @@
   status: newest
   licenses:
     - BSD-2-Clause
-- repo: stalix
-  srcname: bin/miller
-  binname: bin/miller
-  visiblename: bin/miller
-  version: 6.24.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/miller
-  binname: bin/miller
-  visiblename: bin/miller
-  version: 6.25.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: termux
   srcname: miller
   binname: miller
@@ -1052,6 +1052,19 @@
   summary: Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON
   maintainers:
     - termux@github
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 3.4.0
+  origversion: 3.4.0-1
+  status: outdated
+  maintainers:
+    - skitt@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: miller
@@ -1079,19 +1092,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
-  version: 6.0.0
-  origversion: 6.0.0-1
-  status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: miller
   binnames:
@@ -1104,17 +1104,17 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble-updates/universe
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
   srcname: miller
   binnames:
     - miller
   visiblename: miller
-  version: 6.11.0
-  origversion: 6.11.0-1ubuntu0.3
+  version: 6.0.0
+  origversion: 6.0.0-1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - skitt@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_24_04
@@ -1128,6 +1128,19 @@
   status: outdated
   maintainers:
     - skitt@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: miller
+  binnames:
+    - miller
+  visiblename: miller
+  version: 6.11.0
+  origversion: 6.11.0-1ubuntu0.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
 - repo: ubuntu_25_04
@@ -1177,19 +1190,6 @@
   visiblename: miller
   version: 6.18.1
   origversion: 6.18.1-1
-  status: outdated
-  maintainers:
-    - skitt@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: miller
-  binnames:
-    - miller
-  visiblename: miller
-  version: 6.24.0
-  origversion: 6.24.0-1
   status: outdated
   maintainers:
     - skitt@debian.org
