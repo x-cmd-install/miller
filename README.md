@@ -38,22 +38,22 @@ Total: **1,025,143** lines of code across **648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,079 · **Forks**: 315 · **Open issues**: 749 · **Contributors**: 111
+- **Stars**: 10,080 · **Forks**: 318 · **Open issues**: 749 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 59 · **Closed issues**: 689 · **Open issues**: 60 · **Commits**: 9628
+- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 63 · **Closed issues**: 689 · **Open issues**: 60 · **Commits**: 9628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 109 | 50 | 11 | 5 | 127 |
-| last60d | 2026-10-28 | 4 | 153 | 50 | 16 | 5 | 169 |
-| 90d | 2026-09-28 | 4 | 172 | 50 | 16 | 6 | 186 |
-| last180d | 2026-06-30 | 7 | 292 | 59 | 24 | 9 | 330 |
-| 360d | 2026-01-01 | 11 | 459 | 59 | 40 | 10 | 512 |
-| last720d | 2025-01-06 | 13 | 594 | 59 | 68 | 14 | 666 |
+| 30d | 2026-11-28 | 3 | 104 | 54 | 10 | 5 | 105 |
+| last60d | 2026-10-29 | 4 | 153 | 54 | 16 | 5 | 165 |
+| 90d | 2026-09-29 | 4 | 171 | 54 | 16 | 6 | 183 |
+| last180d | 2026-07-01 | 7 | 289 | 63 | 24 | 9 | 273 |
+| 360d | 2026-01-02 | 11 | 455 | 63 | 40 | 10 | 502 |
+| last720d | 2025-01-07 | 13 | 594 | 63 | 68 | 14 | 664 |
 
 ## Release assets
 
@@ -98,25 +98,6 @@ Total: **1,025,143** lines of code across **648** files in the top 5 languages.
 | [miller-6.25.0.tar.gz](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz) | 3.4 MiB | `native/unknown` |
 | [miller-6.25.0.tar.gz.sha256](https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0.tar.gz.sha256) | 87 B | `other` |
 
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/miller). **9** are ✅ on the latest upstream release, **80** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.24.0` | ⚠️ outdated |
-| Debian 14 | `6.24.0` | ⚠️ outdated |
-| Debian 13 | `6.13.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.11.0` | ⚠️ outdated |
-| Arch | `6.25.0` | ✅ latest |
-| Homebrew | `6.25.0` | ✅ latest |
-| Fedora rawhide | `6.13.0` | ⚠️ outdated |
-| Nix unstable | `6.24.0` | ⚠️ outdated |
-| Void | `6.24.0` | ⚠️ outdated |
-| Alpine edge | `6.16.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.24.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `miller` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +107,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:07Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:46:24Z._
