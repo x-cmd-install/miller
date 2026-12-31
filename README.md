@@ -24,16 +24,6 @@ Total: **1,025,143** lines of code across **648** files in the top 5 languages.
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.6 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/johnkerl/miller>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,081 · **Forks**: 323 · **Open issues**: 747 · **Contributors**: 110
+- **Stars**: 10,081 · **Forks**: 329 · **Open issues**: 748 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1427 · **Open PRs**: 71 · **Closed issues**: 687 · **Open issues**: 60 · **Commits**: 9628
+- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 77 · **Closed issues**: 688 · **Open issues**: 60 · **Commits**: 9628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 97 | 62 | 9 | 5 | 105 |
-| last60d | 2026-10-31 | 4 | 152 | 62 | 15 | 5 | 165 |
-| 90d | 2026-10-01 | 4 | 170 | 62 | 15 | 6 | 183 |
-| last180d | 2026-07-03 | 7 | 276 | 71 | 22 | 9 | 272 |
-| 360d | 2026-01-04 | 10 | 453 | 71 | 38 | 10 | 501 |
-| last720d | 2025-01-09 | 13 | 592 | 71 | 66 | 14 | 664 |
+| 30d | 2026-12-01 | 2 | 95 | 68 | 8 | 5 | 105 |
+| last60d | 2026-11-01 | 4 | 153 | 68 | 15 | 5 | 165 |
+| 90d | 2026-10-02 | 4 | 171 | 68 | 15 | 6 | 183 |
+| last180d | 2026-07-04 | 7 | 272 | 77 | 23 | 9 | 272 |
+| 360d | 2026-01-05 | 10 | 454 | 77 | 39 | 10 | 501 |
+| last720d | 2025-01-10 | 13 | 593 | 77 | 67 | 14 | 664 |
 
 ## Release assets
 
@@ -117,4 +107,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:42:13Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:23Z._

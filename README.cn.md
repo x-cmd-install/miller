@@ -24,16 +24,6 @@ x install miller
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.6 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/johnkerl/miller>
@@ -48,22 +38,22 @@ x install miller
 
 ## 流行度
 
-- **Star**: 10,081 · **Fork**: 323 · **开放 issue**: 747 · **贡献者**: 110
+- **Star**: 10,081 · **Fork**: 329 · **开放 issue**: 748 · **贡献者**: 111
 
 ## 累计统计
 
-- **发布数**: 78 · **已合并 PR**: 1427 · **开放 PR**: 71 · **已关闭 issue**: 687 · **开放 issue**: 60 · **提交数**: 9628
+- **发布数**: 78 · **已合并 PR**: 1429 · **开放 PR**: 77 · **已关闭 issue**: 688 · **开放 issue**: 60 · **提交数**: 9628
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 97 | 62 | 9 | 5 | 105 |
-| last60d | 2026-10-31 | 4 | 152 | 62 | 15 | 5 | 165 |
-| 90d | 2026-10-01 | 4 | 170 | 62 | 15 | 6 | 183 |
-| last180d | 2026-07-03 | 7 | 276 | 71 | 22 | 9 | 272 |
-| 360d | 2026-01-04 | 10 | 453 | 71 | 38 | 10 | 501 |
-| last720d | 2025-01-09 | 13 | 592 | 71 | 66 | 14 | 664 |
+| 30d | 2026-12-01 | 2 | 95 | 68 | 8 | 5 | 105 |
+| last60d | 2026-11-01 | 4 | 153 | 68 | 15 | 5 | 165 |
+| 90d | 2026-10-02 | 4 | 171 | 68 | 15 | 6 | 183 |
+| last180d | 2026-07-04 | 7 | 272 | 77 | 23 | 9 | 272 |
+| 360d | 2026-01-05 | 10 | 454 | 77 | 39 | 10 | 501 |
+| last720d | 2025-01-10 | 13 | 593 | 77 | 67 | 14 | 664 |
 
 ## Release 资产
 
@@ -117,4 +107,4 @@ miller 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:42:14Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:35:24Z._
