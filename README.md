@@ -14,15 +14,25 @@ x install miller
 
 ## Code insight
 
-Total: **1,025,143** lines of code across **648** files in the top 5 languages.
+Total: **1,025,441** lines of code across **654** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 715,993 | 0 | 0 | 97 |
-| Go | 291,886 | 10,956 | 10,654 | 421 |
-| Autoconf | 10,525 | 785 | 4,060 | 94 |
+| Json | 715,995 | 0 | 0 | 99 |
+| Go | 292,180 | 10,998 | 10,690 | 425 |
+| Autoconf | 10,527 | 785 | 4,061 | 94 |
 | Css | 1,504 | 115 | 356 | 5 |
 | Sh | 1,185 | 270 | 161 | 31 |
+
+## OpenSSF Scorecard
+
+Overall score: **5.6 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -33,27 +43,27 @@ Total: **1,025,143** lines of code across **648** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.25.0` (2026-12-21)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2027-01-01
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 10,081 · **Forks**: 329 · **Open issues**: 748 · **Contributors**: 111
+- **Stars**: 10,083 · **Forks**: 335 · **Open issues**: 749 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1429 · **Open PRs**: 77 · **Closed issues**: 688 · **Open issues**: 60 · **Commits**: 9628
+- **Releases**: 78 · **Merged PRs**: 1450 · **Open PRs**: 64 · **Closed issues**: 692 · **Open issues**: 57 · **Commits**: 9649
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 95 | 68 | 8 | 5 | 105 |
-| last60d | 2026-11-01 | 4 | 153 | 68 | 15 | 5 | 165 |
-| 90d | 2026-10-02 | 4 | 171 | 68 | 15 | 6 | 183 |
-| last180d | 2026-07-04 | 7 | 272 | 77 | 23 | 9 | 272 |
-| 360d | 2026-01-05 | 10 | 454 | 77 | 39 | 10 | 501 |
-| last720d | 2025-01-10 | 13 | 593 | 77 | 67 | 14 | 664 |
+| 30d | 2026-12-02 | 2 | 112 | 55 | 12 | 2 | 126 |
+| last60d | 2026-11-02 | 4 | 171 | 55 | 19 | 2 | 186 |
+| 90d | 2026-10-03 | 4 | 192 | 55 | 19 | 3 | 204 |
+| last180d | 2026-07-05 | 6 | 285 | 63 | 27 | 6 | 294 |
+| 360d | 2026-01-06 | 10 | 475 | 64 | 43 | 7 | 523 |
+| last720d | 2025-01-11 | 13 | 614 | 64 | 71 | 11 | 684 |
 
 ## Release assets
 
@@ -107,4 +117,4 @@ Install metadata for miller lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:23Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:01:03Z._
